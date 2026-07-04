@@ -1,7 +1,7 @@
 {
   "name": "PhotoCheck 1&1 Field",
   "short_name": "PhotoCheck",
-  "description": "PhotoCheck 1&1 Field Checklist - Created by JKB Projekt",
+  "description": "PhotoCheck 1&1 Field - Created by JKB Projekt",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
