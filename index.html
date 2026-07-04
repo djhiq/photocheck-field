@@ -1,27 +1,316 @@
-<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>PhotoCheck 1&1 Field</title><meta name="theme-color" content="#111827"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icons/icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><style>
-:root{--bg:#f3f4f6;--card:#fff;--text:#111827;--muted:#6b7280;--border:#e5e7eb;--dark:#111827;--green:#16a34a;--yellow:#f59e0b;--red:#dc2626;--blue:#2563eb}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--text)}.app{max-width:580px;margin:auto;min-height:100vh;padding-bottom:18px}.header{position:sticky;top:0;z-index:5;background:linear-gradient(135deg,#111827,#374151);color:white;padding:17px 15px 13px;border-bottom-left-radius:24px;border-bottom-right-radius:24px;box-shadow:0 8px 22px #0002}.brand{font-size:25px;font-weight:950}.sub{font-size:12px;opacity:.78;margin-top:3px}.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.meta input{width:100%;font-size:16px;padding:12px;border:0;border-radius:14px;outline:0;background:white}.meta .full{grid-column:1/-1}.lb-card{margin-top:10px;background:#ffffff18;border:1px solid #ffffff28;border-radius:16px;padding:10px}.lb-title{font-size:14px;font-weight:850;margin-bottom:8px}.lb-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}.lb-btn{border:1px solid #ffffff40;background:#ffffff14;color:white;border-radius:13px;padding:12px;font-size:16px;font-weight:900}.lb-btn.active{background:#fff;color:#111827}.progress-wrap{margin-top:12px;background:#ffffff30;border-radius:999px;height:12px;overflow:hidden}.progress-bar{height:100%;width:0;background:#22c55e;border-radius:999px;transition:.2s}.summary{margin-top:8px;font-size:13px;opacity:.9}.main{padding:14px}.screen{display:none}.screen.active{display:block}.card{background:var(--card);border:1px solid var(--border);border-radius:18px;box-shadow:0 6px 18px #00000012;margin-bottom:12px;overflow:hidden}.section{width:100%;text-align:left;border:0;padding:15px;background:var(--card);display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:18px;min-height:82px}.section-title{font-size:18px;font-weight:950;line-height:1.15}.section-sub{color:var(--muted);font-size:14px;margin-top:5px}.status{min-width:76px;border-radius:999px;padding:9px 10px;text-align:center;font-size:17px;font-weight:950;border:1px solid var(--border);background:#f9fafb}.s0 .status{color:#9ca3af}.s1 .status{color:var(--yellow);background:#fffbeb}.s2 .status{color:var(--green);background:#ecfdf5}.sblock .status{color:var(--blue);background:#eff6ff}.task{padding:14px}.task-head{display:flex;gap:10px;align-items:flex-start}.check{width:52px;height:52px;min-width:52px;border-radius:16px;border:3px solid #d1d5db;background:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:950}.done>.task-head .check,.single.done .check{background:#dcfce7;color:var(--green);border-color:var(--green)}.task-title{font-size:18px;font-weight:950;line-height:1.18;margin-top:2px}.task-note{font-size:15px;color:#4b5563;line-height:1.36;margin-top:6px;white-space:pre-line}.important{border-left:6px solid var(--red)}.subchecks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.subcheck{border:2px solid var(--border);background:#fff;border-radius:14px;padding:12px 6px;font-size:15px;font-weight:950;text-align:center;color:#111827}.subcheck.on{background:#dcfce7;border-color:var(--green);color:var(--green)}.top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}.btn{border:0;border-radius:15px;padding:13px 14px;font-size:16px;font-weight:950;background:var(--dark);color:white}.btn.light{background:#fff;color:#111827;border:1px solid var(--border)}.btn.red{background:#dc2626}.title{font-size:24px;font-weight:950}.hint{font-size:14px;color:var(--muted);line-height:1.38;margin:4px 2px 12px;white-space:pre-line}.desc{background:#fff7ed;border:1px solid #fed7aa;border-radius:16px;padding:12px;margin:10px 0 13px;color:#7c2d12;font-size:15px;font-weight:750;line-height:1.35}.tool-row{background:#fff;border:1px solid var(--border);border-radius:18px;padding:12px;margin-bottom:10px;display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;box-shadow:0 5px 14px #0000000d}.tool-row .btn{width:100%}.tool-desc{font-size:14px;color:#4b5563;line-height:1.3}.report{white-space:pre-wrap;background:#111827;color:white;border-radius:16px;padding:14px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.45}.rules{padding:16px}.rules h2{margin:0 0 12px;font-size:21px}.rules ul{margin:0;padding-left:20px}.rules li{margin:9px 0;line-height:1.35}.confirm{margin-top:15px;border:2px solid var(--border);border-radius:16px;padding:14px;font-size:17px;font-weight:900;display:flex;gap:10px;align-items:center}.confirm.on{background:#dcfce7;border-color:#16a34a;color:#166534}.footer-note{text-align:center;color:#6b7280;font-size:12px;margin-top:14px}.hidden{display:none!important}@media(max-width:390px){.section-title{font-size:17px}.task-title{font-size:17px}.task-note{font-size:14px}.tool-row{grid-template-columns:1fr}}
-</style></head><body><div class="app"><div class="header"><div class="brand">PhotoCheck 1&1</div><div class="sub">Created by JKB Projekt - Field v0.5</div><div class="meta"><input id="siteId" class="full" placeholder="Site ID"><input id="installer" placeholder="Monter"><input id="dateField" type="date"></div><div class="lb-card"><div class="lb-title">Czy na SITE jest system L08 / 4G LB?</div><div class="lb-buttons"><button id="lbYes" class="lb-btn" onclick="setLb(true)">TAK</button><button id="lbNo" class="lb-btn" onclick="setLb(false)">NIE</button></div></div><div class="progress-wrap"><div id="progressBar" class="progress-bar"></div></div><div id="summary" class="summary">0/0 wykonane</div></div><div class="main"><section id="home" class="screen active"><div class="hint">Wejdz w dowolny dzial w dowolnym czasie. Zielony dzial = wszystko wykonane. Zolty = rozpoczety. Szary = nierozpoczety.</div><div id="sections"></div><div class="tool-row"><button class="btn" onclick="showReport()">RAPORT</button><div class="tool-desc">Generuje raport postepu checklisty jako tekst do skopiowania.</div></div><div class="tool-row"><button class="btn light" onclick="downloadJson()">DANE</button><div class="tool-desc">Eksportuje dane checklisty dla Back Office.</div></div><div class="tool-row"><button class="btn red" onclick="resetAll()">RESET CHECKLISTY</button><div class="tool-desc">Usuwa wszystkie zaznaczenia z tego urzadzenia.</div></div><div class="footer-note">Dane zapisuja sie lokalnie w telefonie / przegladarce.</div></section><section id="sectionScreen" class="screen"><div class="top"><button class="btn light" onclick="goHome()">← Dzialy</button><div id="sectionCount" class="status">0/0</div></div><div id="sectionName" class="title"></div><div id="sectionDesc" class="desc hidden"></div><div id="tasks"></div></section><section id="reportScreen" class="screen"><div class="top"><button class="btn light" onclick="goHome()">← Dzialy</button><button class="btn" onclick="copyReport()">Kopiuj</button></div><div class="title">Raport</div><div class="hint">Skopiuj i wyslij do Back Office.</div><div id="report" class="report"></div></section></div></div><script>
-const CONFIG = [{"id": "rules", "title": "ZASADY WYKONYWANIA ZDJEC", "type": "rules", "rules": ["Zdjecia musza byc ostre i czytelne - sprawdz je po wykonaniu.", "Fotografuj zgodnie z opisem i wymaganiami kazdego punktu.", "Dopilnuj, aby numer sektora byl widoczny na zdjeciu, jesli jest wymagany.", "Pamietaj o zdjeciach ogolnych (z dystansu) przy fotografowaniu szczegolow.", "Uzywaj trybu szerokiego kata aparatu przy fotografowaniu z bliskiej odleglosci."], "items": []}, {"id": "material_scan", "title": "0.0 MATERIAL SCAN", "description": "Zdjecia wykonuj z bliskiej odleglosci od naklejek, prostopadle (nie pod katem). Na zdjeciu ma byc widoczna naklejka oraz numer sektora.", "items": [{"id": "mat_qpa_mb", "title": "Antena QPA (4G MB)", "note": "Widoczne SN i QR - Numer sektora - Ostre zdjecie", "mode": "sectors", "labels": ["S1", "S2", "S3"]}, {"id": "mat_2pa_lb", "title": "Antena 2PA (4G LB)", "note": "Widoczne SN i QR - Numer sektora - Ostre zdjecie", "mode": "sectors", "labels": ["S1", "S2", "S3"], "requiresLb": true}, {"id": "mat_aau_5g", "title": "AAU (5G)", "note": "Widoczne SN i QR - Numer sektora - Ostre zdjecie", "mode": "sectors", "labels": ["S1", "S2", "S3"]}, {"id": "mat_drts_5g", "title": "D-RTS (5G)", "note": "Widoczne SN i QR - Numer sektora - Ostre zdjecie", "mode": "sectors", "labels": ["S1", "S2", "S3"]}, {"id": "mat_rru_mb", "title": "RRU (4G MB)", "note": "Widoczne SN i QR - Numer sektora - Ostre zdjecie", "mode": "sectors", "labels": ["S1", "S2", "S3"]}, {"id": "mat_rru_lb", "title": "RRU (4G LB)", "note": "Widoczne SN i QR - Numer sektora - Ostre zdjecie", "mode": "sectors", "labels": ["S1", "S2", "S3"], "requiresLb": true}, {"id": "mat_rect", "title": "Rectifier 1 & 2", "note": "Jedno zdjecie - Widoczne SN i QR - Opis Rectifier 1 / Rectifier 2", "mode": "labels", "labels": ["Rectifier 1", "Rectifier 2"]}, {"id": "mat_stu", "title": "STU", "note": "Widoczne SN i QR - Ostre zdjecie", "mode": "single"}]}, {"id": "radio_s1_s3", "title": "1.1-1.3 RADIO EQUIPMENT S1-S3", "description": "W tym dziale potwierdzasz dokumentacje i pomiary dla anten, RRU, RET, D-RTS oraz jumperow.", "items": [{"id": "azymuter", "title": "Raport z Azymutera", "note": "Wymagania dotyczace raportu: zmierzony azymut powinien byc zgodny z wartoscia Target. Tilt powinien miescic sie w zakresie +-0,5 stopnia od wartosci oczekiwanej. Pomiary wykonujemy dla kazdej anteny przy wlaczonym GPS/GLO.", "mode": "antennas_6_9"}, {"id": "tilt_mech", "title": "Tilt mechaniczny (poziomica)", "note": "Pomiar poziomica elektroniczna na froncie anteny. Na zdjeciu widoczne: numer sektora (S1/S2/S3), azymut, Band (LB/MB/5G), wysokosc anteny z projektu oraz Tilt.", "mode": "antennas_6_9"}, {"id": "rru_cables", "title": "Podlaczenie kabli RRU", "note": "Wykonaj 2-3 zdjecia kazdego RRU od spodu. Wszystkie zlacza musza byc widoczne. Widoczne zabezpieczenie zlaczy przed woda.", "mode": "rru_3_6"}, {"id": "drts_cable", "title": "Podlaczenie kabla D-RTS", "note": "Dotyczy 5G. Widoczne zlacze od dolu. Numer sektora widoczny na zdjeciu.", "mode": "sectors", "labels": ["S1", "S2", "S3"]}, {"id": "ret_cables", "title": "Podlaczenie kabli RET", "note": "Dotyczy 4G. Widoczne podlaczenie RET RRU <-> 4G MB. Dla 4G LB widoczny Daisy Chain 4G MB <-> 4G LB.", "mode": "ret_3_6"}, {"id": "lb_port", "title": "Port LB w antenie 4G", "note": "Widoczny port B20 / 4G LB: jumper lub zaslepka INOX. Numer sektora widoczny na zdjeciu.", "mode": "sectors", "labels": ["S1", "S2", "S3"], "requiresLb": true}, {"id": "jumper", "title": "Jumper", "note": "Widoczne cale jumpery 4G MB oraz 4G LB. Numer sektora widoczny na zdjeciu.", "mode": "rru_3_6"}]}, {"id": "radio_common", "title": "2.1 RADIO EQUIPMENT COMMON", "items": [{"id": "gps", "title": "Antena GPS", "note": "Widoczna cala antena GPS - Widoczne podlaczenie kabla - Zdjecie z dystansu", "mode": "single"}, {"id": "ocb", "title": "Optical Connection Box", "note": "Otwarta skrzynka - Widoczne wszystkie polaczenia - Widoczne tlumiki (Attenuatory)", "mode": "single"}, {"id": "stu_cables", "title": "Podlaczenie kabli STU", "note": "Widoczne wszystkie zlacza - Oznaczenia kabli", "mode": "single"}]}, {"id": "power", "title": "3.1 POWER EQUIPMENT", "items": [{"id": "euv", "title": "Skrzynka bezpiecznikowa AC (EUV)", "note": "Otwarta skrzynka bez plyty zabezpieczajacej - Spod z kablami i opisami kabli.\n\nWAZNE: Sprawdz kolejnosc kabli zasilajacych:\nL1 brazowy\nL2 czarny\nL3 szary\nN niebieski\nPE zolto-zielony", "mode": "single", "important": true}, {"id": "stu_site_id", "title": "STU z oznaczeniem SITE ID", "note": "Cale STU z naklejonym Site ID", "mode": "single"}, {"id": "rectifier", "title": "Rectifier", "note": "2-4 zdjecia - Widoczne wszystkie polaczenia - Widoczne oznaczenia - Uziemienie", "mode": "single"}]}, {"id": "stickers_key", "title": "4.1 / 5.1 STICKERS + KEY SAFE", "items": [{"id": "safety_stickers", "title": "Naklejki i oznaczenia stref bezpieczenstwa", "note": "Naklejki na antenach - Naklejki KB - Naklejki ostrzegawcze - Naklejka \"Przewod w kominie\"", "mode": "single"}, {"id": "key_safe", "title": "Skrytka na klucze (Tresor) + Klucze", "note": "2-4 zdjecia - Klucze obiektu - Tresor - ILOQ - Kod klodki lub zamka, jezeli wystepuje", "mode": "single"}]}, {"id": "ready", "title": "7.4 GOTOWA INSTALACJA", "items": [{"id": "key", "title": "7.4.0 Klucze", "note": "Klucze w Tresor - Tresor z dystansu - Tresor z bliska - Otwarty Tresor", "mode": "single"}, {"id": "street", "title": "7.4.1 Street view", "note": "Kilka zdjec budynku z ulicy - Rozne strony budynku - Widoczne miejsce instalacji anten", "mode": "single"}, {"id": "panorama", "title": "7.4.2 360 Panorama", "note": "Panorama 360 lub kilka zdjec - Widoczna konstrukcja - Zdjecia w roznych kierunkach", "mode": "single"}, {"id": "steel", "title": "7.4.4 Konstrukcja stalowa", "note": "2-3 zdjecia konstrukcji stalowej", "mode": "single"}, {"id": "earthing_mast", "title": "7.4.5 Uziemienie masztu", "note": "2-3 zdjecia polaczenia konstrukcji z uziemieniem PA - NIE instalacja odgromowa", "mode": "single", "important": true}, {"id": "fence", "title": "7.4.6 Ogrodzenie", "note": "Zdjecie calego ogrodzenia, jezeli wystepuje", "mode": "single"}, {"id": "anchor", "title": "7.4.7 Kotwienie / mocowanie konstrukcji", "note": "Zdjecia kotwienia konstrukcji do budynku - Miejsce montazu konstrukcji - Prace zanikajace", "mode": "single"}, {"id": "dc_earthing", "title": "7.4.10 Uziemienie kabli DC", "note": "Groundingi kabli DC przed wejsciem do budynku - Uziemienie STU i Rectifier", "mode": "single"}, {"id": "cable_trays", "title": "7.4.11 Trasy kablowe", "note": "Trasy kablowe - Maszt - Dach - Pod dachem - Otwarte koryta - Petle zapasu kabli", "mode": "single"}, {"id": "lighting", "title": "7.4.12 Oswietlenie na stacji", "note": "Instalacja oswietlenia - Przyciski - Puszki elektryczne - Lampy", "mode": "single"}, {"id": "cable_way", "title": "7.4.14 Trasa kablowa", "note": "Przebieg trasy kablowej - Kilka zdjec - Wykorzystac zdjecia z 7.4.11", "mode": "single"}, {"id": "access", "title": "7.4.15 Elementy zapewnienia dostepu", "note": "Drogi dostepowe - Drabiny - Stopnie - Mostki - Oznaczenie przeszkod tasma zolto-czarna", "mode": "single"}, {"id": "fiber_power", "title": "7.4.16 Zasilanie / swiatlowod", "note": "Prowadzenie zasilania i swiatlowodu - Dach - Piwnica - Punkty przekazania", "mode": "single"}, {"id": "meter", "title": "7.4.17 Licznik pradu", "note": "Skrzynka licznikowa - Licznik, jezeli zamontowany", "mode": "single"}, {"id": "electric_docs", "title": "7.4.18 Dokumentacja elektryczna", "note": "Dokumenty DC - Zdjecie dokumentow - Zdjecie dokumentow w AC Distribution Box", "mode": "single"}]}, {"id": "equipment_extra", "title": "7.5 EQUIPMENT - DODATKOWE / DUPLIKATY", "items": [{"id": "apl", "title": "7.5.4 Swiatlowod (APL)", "note": "APL + swiatlowod doprowadzony z STU", "mode": "single"}, {"id": "euv_extra", "title": "7.5.8 Skrzynka elektryczna AC (EUV)", "note": "Otwarta i zamknieta skrzynka - Bez pokrywy zabezpieczajacej - Kilka zdjec polaczen i elementow w srodku", "mode": "single"}, {"id": "rect_conn", "title": "7.5.11 Rectifier - polaczenia", "note": "Rectifier 1 i 2 - Wszystkie polaczenia - Oznaczenia - Uziemienie - Kilka zdjec z roznych stron", "mode": "single"}, {"id": "stu_rx", "title": "7.5.15 STU RX", "note": "Po integracji: spod STU - Widoczne swiecace diody przy portach", "mode": "single"}]}, {"id": "antennas_extra", "title": "7.6 ANTENY - DODATKOWE", "items": [{"id": "fall_wire", "title": "7.6.10 Fall prevention wire", "note": "DO WYJASNIENIA z 1&1 - Roboczo: caly maszt z antenami - Zdjecia z roznych stron", "mode": "single", "important": true}, {"id": "height", "title": "7.6.11 Pomiar wysokosci anten", "note": "Pomiar spodu anteny do dachu dalmierzem laserowym. Dach spadzisty: pomiar tasma i wszystkie wymiary potrzebne do okreslenia odleglosci od szczytu masztu.", "mode": "antennas_6_9"}]}, {"id": "dc_docs", "title": "7.8 / 10 DOKUMENTY DC", "items": [{"id": "dguv3", "title": "DGUV3 Protokoll DC", "note": "PDF - Zdjecie dokumentu w AC Distribution Box", "mode": "single"}, {"id": "emess", "title": "Elektromessprotokoll DC", "note": "PDF - Zdjecie dokumentu w AC Distribution Box, jezeli wykonano", "mode": "single"}, {"id": "docs_left_site", "title": "Pozostawienie dokumentacji na Site", "note": "Potwierdz, ze na Site pozostawiono dokumentacje DGUV3 oraz Elektromessprotokoll DC. Wykonaj zdjecie pozostawionej dokumentacji.", "mode": "single"}]}, {"id": "kb", "title": "7.9 KB SICHERHEITSAUFKLEBER", "items": [{"id": "kb_stickers", "title": "Naklejki stref bezpieczenstwa", "note": "Naklejki KB na antenach 4G - Naklejki stref KB - Naklejki na wylazie dachowym - Wszystkie naklejki bezpieczenstwa", "mode": "single"}]}];
-const KEY='photocheck_1und1_field_v05';let state=load();let currentSection=null;function defaultState(){return{siteId:'',installer:'',date:new Date().toISOString().slice(0,10),lb:null,rulesAccepted:false,done:{}}}function load(){try{return Object.assign(defaultState(),JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){return defaultState()}}function save(){state.siteId=document.getElementById('siteId').value.trim().toUpperCase();state.installer=document.getElementById('installer').value.trim();state.date=document.getElementById('dateField').value;localStorage.setItem(KEY,JSON.stringify(state));renderAll()}function setLb(v){state.lb=v;if(v===false)removeHiddenLbChecks();localStorage.setItem(KEY,JSON.stringify(state));renderAll()}function removeHiddenLbChecks(){activeItems(true).filter(i=>i.requiresLb).forEach(i=>keysForItem(i).forEach(k=>delete state.done[k]))}function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}function goHome(){currentSection=null;renderSections();show('home')}function itemLabels(item){if(item.mode==='single')return['OK'];if(item.mode==='sectors'||item.mode==='labels')return item.labels||[];if(item.mode==='antennas_6_9'){let l=['4G MB S1','4G MB S2','4G MB S3','5G S1','5G S2','5G S3'];if(state.lb===true)l.splice(3,0,'4G LB S1','4G LB S2','4G LB S3');return l}if(item.mode==='rru_3_6'||item.mode==='ret_3_6'){let l=['4G MB S1','4G MB S2','4G MB S3'];if(state.lb===true)l.push('4G LB S1','4G LB S2','4G LB S3');return l}return['OK']}function keysForItem(item){return itemLabels(item).map(label=>item.id+'__'+slug(label))}function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'')}function isItemVisible(item){return !(item.requiresLb&&state.lb!==true)}function activeSections(){return CONFIG.map(sec=>sec.type==='rules'?sec:{...sec,items:(sec.items||[]).filter(isItemVisible)})}function activeItems(includeHidden=false){const sections=includeHidden?CONFIG:activeSections();return sections.flatMap(s=>(s.items||[]).map(i=>({...i,sectionTitle:s.title,sectionId:s.id})))}function countItem(item){const keys=keysForItem(item);return{done:keys.filter(k=>state.done[k]).length,total:keys.length}}function countSection(section){if(section.type==='rules')return{done:state.rulesAccepted?1:0,total:1};let total=0,done=0;(section.items||[]).forEach(item=>{const c=countItem(item);total+=c.total;done+=c.done});return{done,total}}function renderAll(){renderHeader();renderSections();if(currentSection)renderTasks()}function renderHeader(){document.getElementById('siteId').value=state.siteId||'';document.getElementById('installer').value=state.installer||'';document.getElementById('dateField').value=state.date||new Date().toISOString().slice(0,10);document.getElementById('lbYes').classList.toggle('active',state.lb===true);document.getElementById('lbNo').classList.toggle('active',state.lb===false);let total=1,done=state.rulesAccepted?1:0;activeItems().forEach(i=>{const c=countItem(i);done+=c.done;total+=c.total});const pct=total?Math.round(done/total*100):0;document.getElementById('progressBar').style.width=pct+'%';document.getElementById('summary').textContent=`${done}/${total} wykonane - ${pct}%`}function renderSections(){const box=document.getElementById('sections');box.innerHTML='';activeSections().forEach(section=>{const c=countSection(section);const cls=section.type==='rules'?'sblock':(c.done===0?'s0':(c.done===c.total?'s2':'s1'));const icon=c.done===c.total?'✓':(c.done===0?'—':'…');const div=document.createElement('div');div.className='card '+cls;div.innerHTML=`<button class="section" onclick="openSection('${section.id}')"><div><div class="section-title">${section.title}</div><div class="section-sub">${section.type==='rules'?(state.rulesAccepted?'Potwierdzone':'Wymaga potwierdzenia'):`${c.done}/${c.total} wykonane`}</div></div><div class="status">${icon}</div></button>`;box.appendChild(div)})}function openSection(id){currentSection=activeSections().find(s=>s.id===id);renderTasks();show('sectionScreen')}function renderTasks(){if(!currentSection)return;const c=countSection(currentSection);document.getElementById('sectionName').textContent=currentSection.title;document.getElementById('sectionCount').textContent=`${c.done}/${c.total}`;const desc=document.getElementById('sectionDesc');if(currentSection.description){desc.textContent=currentSection.description;desc.classList.remove('hidden')}else desc.classList.add('hidden');const box=document.getElementById('tasks');box.innerHTML='';if(currentSection.type==='rules'){const div=document.createElement('div');div.className='card rules';div.innerHTML=`<h2>Zasady wykonywania zdjec</h2><ul>${currentSection.rules.map(r=>`<li>${r}</li>`).join('')}</ul><div class="confirm ${state.rulesAccepted?'on':''}" onclick="toggleRules()"><div class="check">${state.rulesAccepted?'✓':''}</div><div>Zapoznalem sie z zasadami wykonywania zdjec.</div></div>`;box.appendChild(div);return}currentSection.items.forEach(item=>{const c=countItem(item);const all=c.done===c.total;const div=document.createElement('div');div.className='card task '+(all?'done ':'')+(item.important?'important':'');div.innerHTML=`<div class="task-head"><div class="check" onclick="toggleWholeItem('${item.id}')">${all?'✓':''}</div><div><div class="task-title">${item.title}</div><div class="task-note">${item.note}</div></div></div>${renderSubchecks(item)}`;box.appendChild(div)})}function renderSubchecks(item){const labels=itemLabels(item);if(labels.length===1&&labels[0]==='OK')return'';return '<div class="subchecks">'+labels.map(label=>{const key=item.id+'__'+slug(label);return `<button class="subcheck ${state.done[key]?'on':''}" onclick="toggleKey('${key}')">${label}</button>`}).join('')+'</div>'}function toggleRules(){state.rulesAccepted=!state.rulesAccepted;localStorage.setItem(KEY,JSON.stringify(state));renderAll()}function toggleKey(key){state.done[key]=!state.done[key];if(!state.done[key])delete state.done[key];localStorage.setItem(KEY,JSON.stringify(state));renderAll()}function toggleWholeItem(id){const item=activeItems().find(i=>i.id===id);if(!item)return;const keys=keysForItem(item);const all=keys.every(k=>state.done[k]);keys.forEach(k=>{if(all)delete state.done[k];else state.done[k]=true});localStorage.setItem(KEY,JSON.stringify(state));renderAll()}function makeReport(){let items=activeItems();let total=1,done=state.rulesAccepted?1:0;items.forEach(i=>{const c=countItem(i);total+=c.total;done+=c.done});let txt='';txt+='PhotoCheck 1&1 Field Report
-Created by JKB Projekt
-================================
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhotoCheck 1&1 Field</title>
+<meta name="theme-color" content="#111827">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+:root{--bg:#f3f4f6;--card:#fff;--text:#111827;--muted:#6b7280;--border:#e5e7eb;--dark:#111827;--green:#16a34a;--yellow:#f59e0b;--red:#dc2626;--blue:#2563eb}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--text)}
+.app{max-width:580px;margin:auto;min-height:100vh;padding-bottom:18px}
+.header{position:sticky;top:0;z-index:5;background:linear-gradient(135deg,#111827,#374151);color:white;padding:17px 15px 13px;border-bottom-left-radius:24px;border-bottom-right-radius:24px;box-shadow:0 8px 22px #0002}
+.brand{font-size:25px;font-weight:950;letter-spacing:-.4px}.sub{font-size:12px;opacity:.78;margin-top:3px}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.meta input{width:100%;font-size:16px;padding:12px;border:0;border-radius:14px;outline:0;background:white}.meta .full{grid-column:1/-1}
+.lb-card{margin-top:10px;background:#ffffff18;border:1px solid #ffffff28;border-radius:16px;padding:10px}.lb-title{font-size:14px;font-weight:850;margin-bottom:8px}.lb-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lb-btn{border:1px solid #ffffff40;background:#ffffff14;color:white;border-radius:13px;padding:12px;font-size:16px;font-weight:900}.lb-btn.active{background:#fff;color:#111827}
+.progress-wrap{margin-top:12px;background:#ffffff30;border-radius:999px;height:12px;overflow:hidden}.progress-bar{height:100%;width:0;background:#22c55e;border-radius:999px;transition:.2s}.summary{margin-top:8px;font-size:13px;opacity:.9}
+.main{padding:14px}.screen{display:none}.screen.active{display:block}
+.card{background:var(--card);border:1px solid var(--border);border-radius:18px;box-shadow:0 6px 18px #00000012;margin-bottom:12px;overflow:hidden}
+.section{width:100%;text-align:left;border:0;padding:15px;background:var(--card);display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:18px;min-height:82px}.section-title{font-size:18px;font-weight:950;line-height:1.15}.section-sub{color:var(--muted);font-size:14px;margin-top:5px}
+.status{min-width:76px;border-radius:999px;padding:9px 10px;text-align:center;font-size:17px;font-weight:950;border:1px solid var(--border);background:#f9fafb}.s0 .status{color:#9ca3af}.s1 .status{color:var(--yellow);background:#fffbeb}.s2 .status{color:var(--green);background:#ecfdf5}.sblock .status{color:var(--blue);background:#eff6ff}
+.task{padding:14px}.task-head{display:flex;gap:10px;align-items:flex-start}.check{width:52px;height:52px;min-width:52px;border-radius:16px;border:3px solid #d1d5db;background:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:950;user-select:none}.done>.task-head .check{background:#dcfce7;color:var(--green);border-color:var(--green)}
+.task-title{font-size:18px;font-weight:950;line-height:1.18;margin-top:2px}.task-note{font-size:15px;color:#4b5563;line-height:1.36;margin-top:6px;white-space:pre-line}.important{border-left:6px solid var(--red)}
+.subchecks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.subcheck{border:2px solid var(--border);background:#fff;border-radius:14px;padding:12px 6px;font-size:15px;font-weight:950;text-align:center;color:#111827}.subcheck.on{background:#dcfce7;border-color:var(--green);color:var(--green)}
+.top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}.btn{border:0;border-radius:15px;padding:13px 14px;font-size:16px;font-weight:950;background:var(--dark);color:white}.btn.light{background:#fff;color:#111827;border:1px solid var(--border)}.btn.red{background:#dc2626}
+.title{font-size:24px;font-weight:950;letter-spacing:-.4px}.hint{font-size:14px;color:var(--muted);line-height:1.38;margin:4px 2px 12px;white-space:pre-line}.desc{background:#fff7ed;border:1px solid #fed7aa;border-radius:16px;padding:12px;margin:10px 0 13px;color:#7c2d12;font-size:15px;font-weight:750;line-height:1.35}.hidden{display:none!important}
+.tool-row{background:#fff;border:1px solid var(--border);border-radius:18px;padding:12px;margin-bottom:10px;display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;box-shadow:0 5px 14px #0000000d}.tool-row .btn{width:100%}.tool-desc{font-size:14px;color:#4b5563;line-height:1.3}
+.report{white-space:pre-wrap;background:#111827;color:white;border-radius:16px;padding:14px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.45}
+.rules{padding:16px}.rules h2{margin:0 0 12px;font-size:21px}.rules ul{margin:0;padding-left:20px}.rules li{margin:9px 0;line-height:1.35}.confirm{margin-top:15px;border:2px solid var(--border);border-radius:16px;padding:14px;font-size:17px;font-weight:900;display:flex;gap:10px;align-items:center}.confirm.on{background:#dcfce7;border-color:#16a34a;color:#166534}
+.footer-note{text-align:center;color:#6b7280;font-size:12px;margin-top:14px}
+@media(max-width:390px){.section-title{font-size:17px}.task-title{font-size:17px}.task-note{font-size:14px}.tool-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="header">
+    <div class="brand">PhotoCheck 1&1</div>
+    <div class="sub">Created by JKB Projekt · Field v0.6</div>
+    <div class="meta">
+      <input id="siteId" class="full" placeholder="Site ID">
+      <input id="installer" placeholder="Monter">
+      <input id="dateField" type="date">
+    </div>
+    <div class="lb-card">
+      <div class="lb-title">Czy na SITE jest system L08 / 4G LB?</div>
+      <div class="lb-buttons">
+        <button id="lbYes" class="lb-btn" type="button">TAK</button>
+        <button id="lbNo" class="lb-btn" type="button">NIE</button>
+      </div>
+    </div>
+    <div class="progress-wrap"><div id="progressBar" class="progress-bar"></div></div>
+    <div id="summary" class="summary">0/0 wykonane</div>
+  </div>
+  <div class="main">
+    <section id="home" class="screen active">
+      <div class="hint">Wejdź w dowolny dział w dowolnym czasie. Zielony dział = wszystko wykonane. Żółty = rozpoczęty. Szary = nierozpoczęty.</div>
+      <div id="sections"></div>
+      <div class="tool-row"><button id="reportBtn" class="btn">RAPORT</button><div class="tool-desc">Generuje raport postępu checklisty jako tekst do skopiowania.</div></div>
+      <div class="tool-row"><button id="dataBtn" class="btn light">DANE</button><div class="tool-desc">Eksportuje dane checklisty dla Back Office.</div></div>
+      <div class="tool-row"><button id="resetBtn" class="btn red">RESET CHECKLISTY</button><div class="tool-desc">Usuwa wszystkie zaznaczenia z tego urządzenia.</div></div>
+      <div class="footer-note">Dane zapisują się lokalnie w telefonie / przeglądarce.</div>
+    </section>
+    <section id="sectionScreen" class="screen">
+      <div class="top"><button id="backBtn" class="btn light">← Działy</button><div id="sectionCount" class="status">0/0</div></div>
+      <div id="sectionName" class="title"></div>
+      <div id="sectionDesc" class="desc hidden"></div>
+      <div id="tasks"></div>
+    </section>
+    <section id="reportScreen" class="screen">
+      <div class="top"><button id="backBtn2" class="btn light">← Działy</button><button id="copyBtn" class="btn">Kopiuj</button></div>
+      <div class="title">Raport</div>
+      <div class="hint">Skopiuj i wyślij do Back Office.</div>
+      <div id="report" class="report"></div>
+    </section>
+  </div>
+</div>
+<script>
+const CONFIG = [{"id": "rules", "title": "ZASADY WYKONYWANIA ZDJĘĆ", "type": "rules", "rules": ["Zdjęcia muszą być ostre i czytelne – sprawdź je po wykonaniu.", "Fotografuj zgodnie z opisem i wymaganiami każdego punktu.", "Dopilnuj, aby numer sektora był widoczny na zdjęciu, jeśli jest wymagany.", "Pamiętaj o zdjęciach ogólnych (z dystansu) przy fotografowaniu szczegółów.", "Używaj trybu szerokiego kąta aparatu przy fotografowaniu z bliskiej odległości."], "items": []}, {"id": "material", "title": "0.0 MATERIAL SCAN", "description": "Zdjęcia wykonuj z bliskiej odległości od naklejek, prostopadle (nie pod kątem). Na zdjęciu ma być widoczna naklejka oraz numer sektora.", "items": [{"id": "mat_qpa_mb", "title": "Antena QPA (4G MB)", "note": "Widoczne SN i QR • Numer sektora • Ostre zdjęcie", "labels": ["S1", "S2", "S3"]}, {"id": "mat_2pa_lb", "title": "Antena 2PA (4G LB)", "note": "Widoczne SN i QR • Numer sektora • Ostre zdjęcie", "labels": ["S1", "S2", "S3"], "requiresLb": true}, {"id": "mat_aau_5g", "title": "AAU (5G)", "note": "Widoczne SN i QR • Numer sektora • Ostre zdjęcie", "labels": ["S1", "S2", "S3"]}, {"id": "mat_drts_5g", "title": "D-RTS (5G)", "note": "Widoczne SN i QR • Numer sektora • Ostre zdjęcie", "labels": ["S1", "S2", "S3"]}, {"id": "mat_rru_mb", "title": "RRU (4G MB)", "note": "Widoczne SN i QR • Numer sektora • Ostre zdjęcie", "labels": ["S1", "S2", "S3"]}, {"id": "mat_rru_lb", "title": "RRU (4G LB)", "note": "Widoczne SN i QR • Numer sektora • Ostre zdjęcie", "labels": ["S1", "S2", "S3"], "requiresLb": true}, {"id": "mat_rect", "title": "Rectifier 1 & 2", "note": "Jedno zdjęcie • Widoczne SN i QR • Opis Rectifier 1 / Rectifier 2", "labels": ["Rectifier 1", "Rectifier 2"]}, {"id": "mat_stu", "title": "STU", "note": "Widoczne SN i QR • Ostre zdjęcie", "labels": ["OK"]}]}, {"id": "radio", "title": "1.1-1.3 RADIO EQUIPMENT S1-S3", "description": "Dokumentacja i pomiary dla anten, RRU, RET, D-RTS oraz jumperów.", "items": [{"id": "azymuter", "title": "Raport z Azymutera", "note": "Zmierzony azymut powinien być zgodny z wartością Target. Tilt powinien mieścić się w zakresie ±0,5° od wartości oczekiwanej. Pomiary wykonujemy dla każdej anteny przy włączonym GPS/GLO.", "dynamic": "antennas"}, {"id": "tilt", "title": "Tilt mechaniczny (poziomica)", "note": "Pomiar poziomicą elektroniczną na froncie anteny. Na zdjęciu widoczne: numer sektora, azymut, Band (LB/MB/5G), wysokość anteny z projektu oraz Tilt.", "dynamic": "antennas"}, {"id": "rru_cables", "title": "Podłączenie kabli RRU", "note": "2–3 zdjęcia każdego RRU od spodu. Wszystkie złącza muszą być widoczne. Widoczne zabezpieczenie złączy przed wodą.", "dynamic": "rru4g"}, {"id": "drts", "title": "Podłączenie kabla D-RTS", "note": "Dotyczy 5G. Widoczne złącze od dołu. Numer sektora widoczny na zdjęciu.", "labels": ["S1", "S2", "S3"]}, {"id": "ret", "title": "Podłączenie kabli RET", "note": "Dotyczy 4G. Widoczne podłączenie RET RRU ↔ 4G MB. Dla 4G LB widoczny Daisy Chain 4G MB ↔ 4G LB.", "dynamic": "rru4g"}, {"id": "lb_port", "title": "Port LB w antenie 4G", "note": "Widoczny port B20 / 4G LB: jumper lub zaślepka INOX. Numer sektora widoczny na zdjęciu.", "labels": ["S1", "S2", "S3"], "requiresLb": true}, {"id": "jumper", "title": "Jumper", "note": "Widoczne całe jumpery 4G MB oraz 4G LB. Numer sektora widoczny na zdjęciu.", "dynamic": "rru4g"}]}, {"id": "common", "title": "2.1 RADIO EQUIPMENT COMMON", "items": [{"id": "gps", "title": "Antena GPS", "note": "Widoczna cała antena GPS • Widoczne podłączenie kabla • Zdjęcie z dystansu", "labels": ["OK"]}, {"id": "ocb", "title": "Optical Connection Box", "note": "Otwarta skrzynka • Widoczne wszystkie połączenia • Widoczne tłumiki (Attenuatory)", "labels": ["OK"]}, {"id": "stu_cables", "title": "Podłączenie kabli STU", "note": "Widoczne wszystkie złącza • Oznaczenia kabli", "labels": ["OK"]}]}, {"id": "power", "title": "3.1 POWER EQUIPMENT", "items": [{"id": "euv", "title": "Skrzynka bezpiecznikowa AC (EUV)", "note": "Otwarta skrzynka bez płyty zabezpieczającej • Spód z kablami i opisami kabli.\n\nWAŻNE: Sprawdź kolejność kabli zasilających:\nL1 🟤 Brązowy\nL2 ⚫ Czarny\nL3 ⚪ Szary\nN 🔵 Niebieski\nPE 🟢🟡 Żółto-zielony", "labels": ["OK"], "important": true}, {"id": "stu_id", "title": "STU z oznaczeniem SITE ID", "note": "Całe STU z naklejonym Site ID", "labels": ["OK"]}, {"id": "rectifier", "title": "Rectifier", "note": "2–4 zdjęcia • Widoczne wszystkie połączenia • Widoczne oznaczenia • Uziemienie", "labels": ["OK"]}]}, {"id": "stickers", "title": "4.1 / 5.1 STICKERS + KEY SAFE", "items": [{"id": "stickers", "title": "Naklejki i oznaczenia stref bezpieczeństwa", "note": "Naklejki na antenach • Naklejki KB • Naklejki ostrzegawcze • Naklejka „Przewód w kominie”", "labels": ["OK"]}, {"id": "key_safe", "title": "Skrytka na klucze (Tresor) + Klucze", "note": "2–4 zdjęcia • Klucze obiektu • Tresor • ILOQ • Kod kłódki lub zamka, jeżeli występuje", "labels": ["OK"]}]}, {"id": "ready", "title": "7.4 GOTOWA INSTALACJA", "items": [{"id": "key", "title": "7.4.0 Klucze", "note": "Klucze w Tresor • Tresor z dystansu • Tresor z bliska • Otwarty Tresor", "labels": ["OK"]}, {"id": "street", "title": "7.4.1 Street view", "note": "Kilka zdjęć budynku z ulicy • Różne strony budynku • Widoczne miejsce instalacji anten", "labels": ["OK"]}, {"id": "panorama", "title": "7.4.2 360° Panorama", "note": "Panorama 360° lub kilka zdjęć • Widoczna konstrukcja • Zdjęcia w różnych kierunkach", "labels": ["OK"]}, {"id": "steel", "title": "7.4.4 Konstrukcja stalowa", "note": "2–3 zdjęcia konstrukcji stalowej", "labels": ["OK"]}, {"id": "mast_ground", "title": "7.4.5 Uziemienie masztu", "note": "2–3 zdjęcia połączenia konstrukcji z uziemieniem PA • !!! NIE instalacja odgromowa !!!", "labels": ["OK"], "important": true}, {"id": "fence", "title": "7.4.6 Ogrodzenie", "note": "Zdjęcie całego ogrodzenia, jeżeli występuje", "labels": ["OK"]}, {"id": "anchor", "title": "7.4.7 Kotwienie / mocowanie konstrukcji", "note": "Zdjęcia kotwienia konstrukcji do budynku • Miejsce montażu konstrukcji • Prace zanikające", "labels": ["OK"]}, {"id": "dc_ground", "title": "7.4.10 Uziemienie kabli DC", "note": "Groundingi kabli DC przed wejściem do budynku • Uziemienie STU i Rectifier", "labels": ["OK"]}, {"id": "trasy", "title": "7.4.11 Trasy kablowe", "note": "Trasy kablowe • Maszt • Dach • Pod dachem • Otwarte koryta • Pętle zapasu kabli", "labels": ["OK"]}, {"id": "light", "title": "7.4.12 Oświetlenie na stacji", "note": "Instalacja oświetlenia • Przyciski • Puszki elektryczne • Lampy", "labels": ["OK"]}, {"id": "cableway", "title": "7.4.14 Trasa kablowa", "note": "Przebieg trasy kablowej • Kilka zdjęć • Wykorzystać zdjęcia z 7.4.11", "labels": ["OK"]}, {"id": "access", "title": "7.4.15 Elementy zapewnienia dostępu", "note": "Drogi dostępowe • Drabiny • Stopnie • Mostki • Oznaczenie przeszkód taśmą żółto-czarną", "labels": ["OK"]}, {"id": "fiberpower", "title": "7.4.16 Zasilanie / światłowód", "note": "Prowadzenie zasilania i światłowodu • Dach • Piwnica • Punkty przekazania", "labels": ["OK"]}, {"id": "meter", "title": "7.4.17 Licznik prądu", "note": "Skrzynka licznikowa • Licznik, jeżeli zamontowany", "labels": ["OK"]}, {"id": "edocs", "title": "7.4.18 Dokumentacja elektryczna", "note": "Dokumenty DC • Zdjęcie dokumentów • Zdjęcie dokumentów w AC Distribution Box", "labels": ["OK"]}]}, {"id": "equip_extra", "title": "7.5 EQUIPMENT - DODATKOWE / DUPLIKATY", "items": [{"id": "apl", "title": "7.5.4 Światłowód (APL)", "note": "APL + światłowód doprowadzony z STU", "labels": ["OK"]}, {"id": "euv_extra", "title": "7.5.8 Skrzynka elektryczna AC (EUV)", "note": "Otwarta i zamknięta skrzynka • Bez pokrywy zabezpieczającej • Kilka zdjęć połączeń i elementów w środku", "labels": ["OK"]}, {"id": "rect_conn", "title": "7.5.11 Rectifier – połączenia", "note": "Rectifier 1 i 2 • Wszystkie połączenia • Oznaczenia • Uziemienie • Kilka zdjęć z różnych stron", "labels": ["OK"]}, {"id": "stu_rx", "title": "7.5.15 STU RX", "note": "Po integracji: spód STU • Widoczne świecące diody przy portach", "labels": ["OK"]}]}, {"id": "ant_extra", "title": "7.6 ANTENY - DODATKOWE", "items": [{"id": "fall", "title": "7.6.10 Fall prevention wire", "note": "!!! DO WYJAŚNIENIA z 1&1 !!! • Roboczo: cały maszt z antenami • Zdjęcia z różnych stron", "labels": ["OK"], "important": true}, {"id": "height", "title": "7.6.11 Pomiar wysokości anten", "note": "Pomiar spodu anteny do dachu dalmierzem laserowym. Dach spadzisty: pomiar taśmą i wszystkie wymiary potrzebne do określenia odległości od szczytu masztu.", "dynamic": "antennas"}]}, {"id": "dc_docs", "title": "7.8 / 10 DOKUMENTY DC", "items": [{"id": "dguv3", "title": "DGUV3 Protokoll DC", "note": "PDF • Zdjęcie dokumentu w AC Distribution Box", "labels": ["OK"]}, {"id": "emess", "title": "Elektromessprotokoll DC", "note": "PDF • Zdjęcie dokumentu w AC Distribution Box, jeżeli wykonano", "labels": ["OK"]}, {"id": "left_site", "title": "Pozostawienie dokumentacji na Site", "note": "Potwierdź, że na Site pozostawiono dokumentację DGUV3 oraz Elektromessprotokoll DC. Wykonaj zdjęcie pozostawionej dokumentacji.", "labels": ["OK"]}]}, {"id": "kb", "title": "7.9 KB SICHERHEITSAUFKLEBER", "items": [{"id": "kb_stickers", "title": "Naklejki stref bezpieczeństwa", "note": "Naklejki KB na antenach 4G • Naklejki stref KB • Naklejki na wyłazie dachowym • Wszystkie naklejki bezpieczeństwa", "labels": ["OK"]}]}];
+const KEY = "photocheck_1und1_field_v06";
+let state = loadState();
+let currentSectionId = null;
 
-';txt+='Site ID: '+(state.siteId||'-')+'
-';txt+='Monter: '+(state.installer||'-')+'
-';txt+='Data: '+(state.date||'-')+'
-';txt+='System L08 / 4G LB: '+(state.lb===true?'TAK':state.lb===false?'NIE':'-')+'
-';txt+='Zasady zdjec: '+(state.rulesAccepted?'potwierdzone':'NIEPOTWIERDZONE')+'
-
-';txt+='Postep: '+done+'/'+total+'
-
-DZIALY
---------------------------------
-';activeSections().forEach(s=>{const c=countSection(s);txt+=s.title+': '+c.done+'/'+c.total+'
-'});txt+='
-BRAKUJACE / NIEODZNACZONE
---------------------------------
-';if(!state.rulesAccepted)txt+='- [ZASADY] Brak potwierdzenia zapoznania sie z zasadami wykonywania zdjec.
-';items.forEach(i=>{itemLabels(i).forEach(label=>{const key=i.id+'__'+slug(label);if(!state.done[key])txt+='- ['+i.sectionTitle+'] '+i.title+(label!=='OK'?' / '+label:'')+' - '+i.note.replace(/
-/g,' | ')+'
-'})});return txt}function showReport(){if(!state.rulesAccepted){alert('Najpierw potwierdz zapoznanie sie z zasadami wykonywania zdjec.');openSection('rules');return}document.getElementById('report').textContent=makeReport();show('reportScreen')}async function copyReport(){try{await navigator.clipboard.writeText(makeReport());alert('Raport skopiowany.')}catch(e){alert('Nie udalo sie skopiowac automatycznie.')}}function downloadJson(){const payload={app:'PhotoCheck 1&1 Field',version:'0.5',createdBy:'JKB Projekt',exportedAt:new Date().toISOString(),state,checklist:CONFIG};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);const site=(state.siteId||'site').replace(/[^a-z0-9_-]/gi,'_');a.download='photocheck-field-'+site+'.json';a.click();URL.revokeObjectURL(a.href)}function resetAll(){if(!confirm('Usunac wszystkie zaznaczenia na tym urzadzeniu?'))return;localStorage.removeItem(KEY);state=defaultState();currentSection=null;renderAll();show('home')}['siteId','installer','dateField'].forEach(id=>{document.getElementById(id).addEventListener('input',save);document.getElementById(id).addEventListener('change',save)});if('serviceWorker'in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('./service-worker.js').catch(()=>{})})}renderAll();
-</script></body></html>
+function defaultState(){
+  return {siteId:"", installer:"", date:new Date().toISOString().slice(0,10), lb:null, rulesAccepted:false, done:{}};
+}
+function loadState(){
+  try { return Object.assign(defaultState(), JSON.parse(localStorage.getItem(KEY) || "{}")); }
+  catch(e){ return defaultState(); }
+}
+function saveState(){
+  state.siteId = document.getElementById("siteId").value.trim().toUpperCase();
+  state.installer = document.getElementById("installer").value.trim();
+  state.date = document.getElementById("dateField").value;
+  localStorage.setItem(KEY, JSON.stringify(state));
+}
+function labelsFor(item){
+  if(item.dynamic === "antennas"){
+    const labels = ["4G MB S1","4G MB S2","4G MB S3"];
+    if(state.lb === true) labels.push("4G LB S1","4G LB S2","4G LB S3");
+    labels.push("5G S1","5G S2","5G S3");
+    return labels;
+  }
+  if(item.dynamic === "rru4g"){
+    const labels = ["4G MB S1","4G MB S2","4G MB S3"];
+    if(state.lb === true) labels.push("4G LB S1","4G LB S2","4G LB S3");
+    return labels;
+  }
+  return item.labels || ["OK"];
+}
+function visibleItem(item){ return !(item.requiresLb && state.lb !== true); }
+function activeSections(){
+  return CONFIG.map(s => s.type === "rules" ? s : Object.assign({}, s, {items:(s.items || []).filter(visibleItem)}));
+}
+function keyFor(itemId, label){ return itemId + "__" + label.toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_|_$/g,""); }
+function countItem(item){
+  const labels = labelsFor(item);
+  const done = labels.filter(l => state.done[keyFor(item.id,l)]).length;
+  return {done,total:labels.length};
+}
+function countSection(section){
+  if(section.type === "rules") return {done:state.rulesAccepted ? 1 : 0, total:1};
+  let done = 0, total = 0;
+  (section.items || []).forEach(item => { const c = countItem(item); done += c.done; total += c.total; });
+  return {done,total};
+}
+function totals(){
+  let done = state.rulesAccepted ? 1 : 0, total = 1;
+  activeSections().forEach(s => {
+    if(s.type === "rules") return;
+    (s.items || []).forEach(item => { const c = countItem(item); done += c.done; total += c.total; });
+  });
+  return {done,total};
+}
+function renderHeader(){
+  document.getElementById("siteId").value = state.siteId || "";
+  document.getElementById("installer").value = state.installer || "";
+  document.getElementById("dateField").value = state.date || new Date().toISOString().slice(0,10);
+  document.getElementById("lbYes").classList.toggle("active", state.lb === true);
+  document.getElementById("lbNo").classList.toggle("active", state.lb === false);
+  const t = totals();
+  const pct = t.total ? Math.round(t.done/t.total*100) : 0;
+  document.getElementById("progressBar").style.width = pct + "%";
+  document.getElementById("summary").textContent = t.done + "/" + t.total + " wykonane · " + pct + "%";
+}
+function renderSections(){
+  const box = document.getElementById("sections");
+  box.innerHTML = "";
+  activeSections().forEach(section => {
+    const c = countSection(section);
+    const cls = section.type === "rules" ? "sblock" : (c.done === 0 ? "s0" : (c.done === c.total ? "s2" : "s1"));
+    const icon = c.done === c.total ? "✓" : (c.done === 0 ? "—" : "…");
+    const sub = section.type === "rules" ? (state.rulesAccepted ? "Potwierdzone" : "Wymaga potwierdzenia") : c.done + "/" + c.total + " wykonane";
+    const card = document.createElement("div");
+    card.className = "card " + cls;
+    const btn = document.createElement("button");
+    btn.className = "section";
+    btn.type = "button";
+    btn.innerHTML = '<div><div class="section-title">'+section.title+'</div><div class="section-sub">'+sub+'</div></div><div class="status">'+icon+'</div>';
+    btn.addEventListener("click", () => openSection(section.id));
+    card.appendChild(btn);
+    box.appendChild(card);
+  });
+}
+function renderTasks(){
+  const section = activeSections().find(s => s.id === currentSectionId);
+  if(!section) return;
+  const c = countSection(section);
+  document.getElementById("sectionName").textContent = section.title;
+  document.getElementById("sectionCount").textContent = c.done + "/" + c.total;
+  const desc = document.getElementById("sectionDesc");
+  if(section.description){ desc.textContent = section.description; desc.classList.remove("hidden"); }
+  else { desc.classList.add("hidden"); }
+  const box = document.getElementById("tasks");
+  box.innerHTML = "";
+  if(section.type === "rules"){
+    const div = document.createElement("div");
+    div.className = "card rules";
+    div.innerHTML = '<h2>Zasady wykonywania zdjęć</h2><ul>'+section.rules.map(r=>'<li>'+r+'</li>').join("")+'</ul>';
+    const conf = document.createElement("div");
+    conf.className = "confirm" + (state.rulesAccepted ? " on" : "");
+    conf.innerHTML = '<div class="check">'+(state.rulesAccepted ? "✓" : "")+'</div><div>Zapoznałem się z zasadami wykonywania zdjęć.</div>';
+    conf.addEventListener("click", () => { state.rulesAccepted = !state.rulesAccepted; localStorage.setItem(KEY, JSON.stringify(state)); renderAll(); });
+    div.appendChild(conf);
+    box.appendChild(div);
+    return;
+  }
+  (section.items || []).forEach(item => {
+    const c = countItem(item);
+    const card = document.createElement("div");
+    card.className = "card task" + (c.done === c.total ? " done" : "") + (item.important ? " important" : "");
+    const labels = labelsFor(item);
+    card.innerHTML = '<div class="task-head"><div class="check">'+(c.done === c.total ? "✓" : "")+'</div><div><div class="task-title">'+item.title+'</div><div class="task-note">'+item.note+'</div></div></div>';
+    card.querySelector(".check").addEventListener("click", (e) => {
+      e.stopPropagation();
+      const allDone = labels.every(l => state.done[keyFor(item.id,l)]);
+      labels.forEach(l => {
+        const k = keyFor(item.id,l);
+        if(allDone) delete state.done[k]; else state.done[k] = true;
+      });
+      localStorage.setItem(KEY, JSON.stringify(state));
+      renderAll();
+    });
+    if(!(labels.length === 1 && labels[0] === "OK")){
+      const sub = document.createElement("div");
+      sub.className = "subchecks";
+      labels.forEach(label => {
+        const b = document.createElement("button");
+        b.type = "button";
+        const k = keyFor(item.id,label);
+        b.className = "subcheck" + (state.done[k] ? " on" : "");
+        b.textContent = label;
+        b.addEventListener("click", () => {
+          if(state.done[k]) delete state.done[k]; else state.done[k] = true;
+          localStorage.setItem(KEY, JSON.stringify(state));
+          renderAll();
+        });
+        sub.appendChild(b);
+      });
+      card.appendChild(sub);
+    } else {
+      card.addEventListener("click", () => {
+        const k = keyFor(item.id,"OK");
+        if(state.done[k]) delete state.done[k]; else state.done[k] = true;
+        localStorage.setItem(KEY, JSON.stringify(state));
+        renderAll();
+      });
+    }
+    box.appendChild(card);
+  });
+}
+function renderAll(){ renderHeader(); renderSections(); if(currentSectionId) renderTasks(); }
+function show(id){ document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active")); document.getElementById(id).classList.add("active"); window.scrollTo(0,0); }
+function openSection(id){ currentSectionId = id; renderTasks(); show("sectionScreen"); }
+function goHome(){ currentSectionId = null; renderSections(); show("home"); }
+function setLb(val){
+  state.lb = val;
+  if(val === false){
+    Object.keys(state.done).forEach(k => { if(k.includes("_lb") || k.includes("4g_lb")) delete state.done[k]; });
+  }
+  saveState();
+  renderAll();
+}
+function makeReport(){
+  let txt = "PhotoCheck 1&1 Field Report\nCreated by JKB Projekt\n================================\n\n";
+  txt += "Site ID: " + (state.siteId || "-") + "\n";
+  txt += "Monter: " + (state.installer || "-") + "\n";
+  txt += "Data: " + (state.date || "-") + "\n";
+  txt += "System L08 / 4G LB: " + (state.lb === true ? "TAK" : state.lb === false ? "NIE" : "-") + "\n";
+  txt += "Zasady zdjęć: " + (state.rulesAccepted ? "potwierdzone" : "NIEPOTWIERDZONE") + "\n\n";
+  const t = totals();
+  txt += "Postęp: " + t.done + "/" + t.total + "\n\nDZIAŁY\n--------------------------------\n";
+  activeSections().forEach(s => { const c = countSection(s); txt += s.title + ": " + c.done + "/" + c.total + "\n"; });
+  txt += "\nBRAKUJĄCE / NIEODZNACZONE\n--------------------------------\n";
+  if(!state.rulesAccepted) txt += "- [ZASADY] Brak potwierdzenia zapoznania się z zasadami wykonywania zdjęć.\n";
+  activeSections().forEach(s => {
+    if(s.type === "rules") return;
+    (s.items || []).forEach(item => {
+      labelsFor(item).forEach(label => {
+        const k = keyFor(item.id,label);
+        if(!state.done[k]) txt += "- [" + s.title + "] " + item.title + (label !== "OK" ? " / " + label : "") + " — " + item.note.replace(/\n/g," | ") + "\n";
+      });
+    });
+  });
+  return txt;
+}
+function showReport(){
+  saveState();
+  if(!state.rulesAccepted){ alert("Najpierw potwierdź zapoznanie się z zasadami wykonywania zdjęć."); openSection("rules"); return; }
+  document.getElementById("report").textContent = makeReport();
+  show("reportScreen");
+}
+function downloadJson(){
+  saveState();
+  const payload = {app:"PhotoCheck 1&1 Field", version:"0.6", createdBy:"JKB Projekt", exportedAt:new Date().toISOString(), state, checklist:CONFIG};
+  const blob = new Blob([JSON.stringify(payload,null,2)], {type:"application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "photocheck-field-" + (state.siteId || "site").replace(/[^a-z0-9_-]/gi,"_") + ".json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+async function copyReport(){
+  try { await navigator.clipboard.writeText(makeReport()); alert("Raport skopiowany."); }
+  catch(e){ alert("Nie udało się skopiować automatycznie."); }
+}
+function resetAll(){
+  if(!confirm("Usunąć wszystkie zaznaczenia na tym urządzeniu?")) return;
+  localStorage.removeItem(KEY);
+  state = defaultState();
+  currentSectionId = null;
+  renderAll();
+  show("home");
+}
+document.addEventListener("DOMContentLoaded", () => {
+  document.getElementById("lbYes").addEventListener("click", () => setLb(true));
+  document.getElementById("lbNo").addEventListener("click", () => setLb(false));
+  document.getElementById("siteId").addEventListener("input", () => { saveState(); renderHeader(); });
+  document.getElementById("installer").addEventListener("input", () => { saveState(); renderHeader(); });
+  document.getElementById("dateField").addEventListener("change", () => { saveState(); renderHeader(); });
+  document.getElementById("reportBtn").addEventListener("click", showReport);
+  document.getElementById("dataBtn").addEventListener("click", downloadJson);
+  document.getElementById("resetBtn").addEventListener("click", resetAll);
+  document.getElementById("backBtn").addEventListener("click", goHome);
+  document.getElementById("backBtn2").addEventListener("click", goHome);
+  document.getElementById("copyBtn").addEventListener("click", copyReport);
+  renderAll();
+});
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(()=>{}));
+}
+</script>
+</body>
+</html>
